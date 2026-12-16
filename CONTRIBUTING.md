@@ -26,6 +26,7 @@ npm test
 
 ## Releasing (maintainers)
 
-1. Bump `version` in `package.json` and add a section for it to `CHANGELOG.md`.
+1. Bump `version` in `package.json` and both versions in `server.json`, and add a section for it to `CHANGELOG.md`.
 2. Commit, then tag and push: `git tag v0.1.2 && git push origin main v0.1.2`.
 3. The `release` workflow tests, publishes to npm through trusted publishing (no token is stored), and creates the GitHub release from the changelog.
+4. The `mcp-registry` workflow waits for the version to appear on npm and lists it in the official MCP registry.
