@@ -1,6 +1,6 @@
 {
   "name": "eased-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for Eased: give an AI agent a cloud browser and a private Linux sandbox.",
   "license": "MIT",
   "homepage": "https://eased.ai/",
@@ -46,5 +46,6 @@
   "devDependencies": {
     "@types/node": "^22.20.8",
     "typescript": "^7.0.2"
-  }
+  },
+  "mcpName": "io.github.easedai/eased-mcp"
 }

@@ -1,5 +1,7 @@
 # eased-mcp
 
+[![npm](https://img.shields.io/npm/v/eased-mcp)](https://www.npmjs.com/package/eased-mcp) [![ci](https://github.com/easedai/eased-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/easedai/eased-mcp/actions/workflows/ci.yml) [![live](https://github.com/easedai/eased-mcp/actions/workflows/live.yml/badge.svg)](https://github.com/easedai/eased-mcp/actions/workflows/live.yml)
+
 An [MCP](https://modelcontextprotocol.io) server for [Eased](https://eased.ai): give an AI agent a cloud browser and a private Linux sandbox.
 
 With it, an agent in Claude Code, Claude Desktop, Cursor, Codex or any other MCP client can:
@@ -17,7 +19,7 @@ You need Node.js 22 or newer and an Eased API key. Create a key at [app.eased.ai
 **Claude Code**
 
 ```sh
-claude mcp add eased --env EASED_API_KEY=eak_... -- npx -y github:easedai/eased-mcp
+claude mcp add eased --env EASED_API_KEY=eak_... -- npx -y eased-mcp
 ```
 
 **Claude Desktop, Cursor, and other clients** that read a JSON configuration:
@@ -102,7 +104,7 @@ npm test        # type-check, build, and run the tests
 EASED_API_KEY=eak_... node dist/src/index.js   # speaks MCP on stdin and stdout
 ```
 
-The tests use a stand-in for the API and need no key. See [CONTRIBUTING.md](CONTRIBUTING.md).
+The tests use a stand-in for the API and need no key. With `EASED_API_KEY` set, `npm test` also runs `test/live.test.ts`, which creates one small sandbox on the real API and deletes it; CI runs it daily with a key kept as a repository secret. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
