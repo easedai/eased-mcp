@@ -14,7 +14,7 @@ Nothing runs on your computer except this small server, which turns tool calls i
 
 ## Set up
 
-You need Node.js 22 or newer and an Eased API key. Create a key at [app.eased.ai](https://app.eased.ai/) under **API keys**. Access to Eased is by invitation for now.
+You need Node.js 22 or newer and an Eased API key. Create a key at [app.eased.ai](https://app.eased.ai/) under **API keys**. Sign-up is open.
 
 **Claude Code**
 
