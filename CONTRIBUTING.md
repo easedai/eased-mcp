@@ -23,3 +23,9 @@ npm test
 
 - API keys, live view links or `eased_token` values.
 - Sandbox ids, hostnames or output that belong to someone else.
+
+## Releasing (maintainers)
+
+1. Bump `version` in `package.json` and add a section for it to `CHANGELOG.md`.
+2. Commit, then tag and push: `git tag v0.1.2 && git push origin main v0.1.2`.
+3. The `release` workflow tests, publishes to npm through trusted publishing (no token is stored), and creates the GitHub release from the changelog.
