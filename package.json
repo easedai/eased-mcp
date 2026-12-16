@@ -1,0 +1,50 @@
+{
+  "name": "eased-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Eased: give an AI agent a cloud browser and a private Linux sandbox.",
+  "license": "MIT",
+  "homepage": "https://eased.ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/easedai/eased-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/easedai/eased-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sandbox",
+    "browser",
+    "playwright",
+    "ai-agents",
+    "eased"
+  ],
+  "type": "module",
+  "bin": {
+    "eased-mcp": "dist/src/index.js"
+  },
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "test": "tsc && node --test \"dist/test/*.test.js\"",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^7.0.2"
+  }
+}
