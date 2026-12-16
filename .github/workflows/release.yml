@@ -26,12 +26,16 @@ jobs:
       - run: npm ci
       - run: npm test
       - name: Publish to npm
+        # Trusted publishing needs no token. NPM_TOKEN is only for a first
+        # release, before trusted publishing is set up; delete it afterwards.
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
           v=$(node -p 'require("./package.json").version')
           if npm view "eased-mcp@$v" version >/dev/null 2>&1; then
             echo "eased-mcp@$v is already on npm"
           else
-            npm publish --access public
+            npm publish --access public --provenance
           fi
       - name: GitHub release
         env:
