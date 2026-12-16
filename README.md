@@ -1,6 +1,6 @@
 # eased-mcp
 
-[![npm](https://img.shields.io/npm/v/eased-mcp)](https://www.npmjs.com/package/eased-mcp) [![ci](https://github.com/easedai/eased-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/easedai/eased-mcp/actions/workflows/ci.yml) [![live](https://github.com/easedai/eased-mcp/actions/workflows/live.yml/badge.svg)](https://github.com/easedai/eased-mcp/actions/workflows/live.yml)
+[![ci](https://github.com/easedai/eased-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/easedai/eased-mcp/actions/workflows/ci.yml) [![live](https://github.com/easedai/eased-mcp/actions/workflows/live.yml/badge.svg)](https://github.com/easedai/eased-mcp/actions/workflows/live.yml)
 
 An [MCP](https://modelcontextprotocol.io) server for [Eased](https://eased.ai): give an AI agent a cloud browser and a private Linux sandbox.
 
@@ -19,7 +19,7 @@ You need Node.js 22 or newer and an Eased API key. Create a key at [app.eased.ai
 **Claude Code**
 
 ```sh
-claude mcp add eased --env EASED_API_KEY=eak_... -- npx -y eased-mcp
+claude mcp add eased --env EASED_API_KEY=eak_... -- npx -y github:easedai/eased-mcp
 ```
 
 **Claude Desktop, Cursor, and other clients** that read a JSON configuration:

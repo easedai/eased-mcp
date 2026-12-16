@@ -2,7 +2,7 @@
 
 ## 0.1.1
 
-Published to npm as `eased-mcp`. A test against the real API, run daily in CI.
+A test against the real API, run daily in CI.
 
 ## 0.1.0
 
