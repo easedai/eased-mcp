@@ -19,7 +19,7 @@ You need Node.js 22 or newer and an Eased API key. Create a key at [app.eased.ai
 **Claude Code**
 
 ```sh
-claude mcp add eased --env EASED_API_KEY=eak_... -- npx -y github:easedai/eased-mcp
+claude mcp add eased --env EASED_API_KEY=eak_... -- npx -y eased-mcp
 ```
 
 **Claude Desktop, Cursor, and other clients** that read a JSON configuration:
@@ -29,7 +29,7 @@ claude mcp add eased --env EASED_API_KEY=eak_... -- npx -y github:easedai/eased-
   "mcpServers": {
     "eased": {
       "command": "npx",
-      "args": ["-y", "github:easedai/eased-mcp"],
+      "args": ["-y", "eased-mcp"],
       "env": { "EASED_API_KEY": "eak_..." }
     }
   }
@@ -41,7 +41,7 @@ claude mcp add eased --env EASED_API_KEY=eak_... -- npx -y github:easedai/eased-
 ```toml
 [mcp_servers.eased]
 command = "npx"
-args = ["-y", "github:easedai/eased-mcp"]
+args = ["-y", "eased-mcp"]
 env = { EASED_API_KEY = "eak_..." }
 ```
 
