@@ -47,6 +47,21 @@ env = { EASED_API_KEY = "eak_..." }
 
 Then ask your agent something like: *"Open example.org in a browser on Eased, tell me the page title, and give me the live view link."*
 
+## Run a Python test with Goose
+
+The [Goose recipe](examples/goose/python-test.yaml) runs a self-contained Python
+`unittest` file using the standard library. From a checkout of this repository,
+configure a Goose model provider and set `EASED_API_KEY` in your environment:
+
+```sh
+goose run --recipe examples/goose/python-test.yaml --params test_file=./test_project.py
+```
+
+Goose reads the test file into the model prompt and writes it to a new Eased
+sandbox. The recipe requests the test exit code and deletes that sandbox after
+the run. If you interrupt Goose before deletion, remove the sandbox from your
+Eased account.
+
 ## Tools
 
 | Tool | What it does |
